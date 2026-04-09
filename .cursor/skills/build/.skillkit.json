@@ -1,0 +1,9 @@
+{
+  "name": "build",
+  "description": "",
+  "source": "mcpize/mcpize-skills",
+  "sourceType": "github",
+  "subpath": "build",
+  "installedAt": "2026-04-09T04:52:39.735Z",
+  "enabled": true
+}

@@ -1,0 +1,9 @@
+{
+  "name": "publish",
+  "description": "",
+  "source": "mcpize/mcpize-skills",
+  "sourceType": "github",
+  "subpath": "publish",
+  "installedAt": "2026-04-09T04:52:39.747Z",
+  "enabled": true
+}
